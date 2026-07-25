@@ -1,0 +1,24 @@
+{
+  "name": "codex-workflow-kit",
+  "version": "0.1.0",
+  "description": "可独立安装的 Codex 工作流 hooks 与 skills",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "codex-workflow-kit": "./bin/codex-workflow-kit.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "modules/hook-goal-bark/goal_bark.py",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs && python3 -m unittest discover -s test -p 'test_*.py'"
+  },
+  "license": "MIT"
+}
