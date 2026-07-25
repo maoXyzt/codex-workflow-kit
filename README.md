@@ -136,6 +136,10 @@ node ./bin/codex-workflow-kit.mjs list
 
 测试只使用 Node 和 Python 标准库，所有 Bark 网络请求均被 mock。CI 覆盖 Ubuntu 与 macOS。
 
+## 发布
+
+推送 tag 后，CI 会先完成 Ubuntu 与 macOS 测试，全部通过后才创建同名 GitHub Release。Release 内容使用 GitHub 自动生成的 changelog；测试失败时不会发布。
+
 ## 收录原则
 
 新模块必须能跨项目复用，并且明确改善规范性、可靠性或效率。不收录一次性脚本、业务项目专用规则、不可迁移配置，以及仅为未来可能性准备的占位实现。
